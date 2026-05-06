@@ -1,0 +1,19 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.idea/
+*.iml
+node_modules/
+playwright-report/
+test-results/
+.idea/
+*.iml
+node_modules
+playwright-report/
+node_modules/
+test-results/
